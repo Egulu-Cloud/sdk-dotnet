@@ -1,18 +1,12 @@
-<p align="center">
-  <a href="https://egulu.cloud/"><img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/egulu.png" width="72" alt="Egulu"></a>
-</p>
+# Egulu Cloud SDK for .NET
 
-<h1 align="center">Egulu Cloud SDK for .NET</h1>
+[![Release v0.1.0](docs/release.svg)](https://github.com/Egulu-Cloud/sdk-dotnet/releases/tag/v0.1.0) [![.NET · 10](docs/runtime.svg)](#install) [![Apache License 2.0](docs/license.svg)](LICENSE)
 
-<p align="center">Use typed C# request builders to call the Egulu Cloud API from .NET 10.</p>
+Use typed C# request builders to query Egulu Cloud and work with the response in a .NET application.
 
-<p align="center">
-  <a href="https://github.com/Egulu-Cloud/sdk-dotnet/releases/tag/v0.1.0">v0.1.0</a> &nbsp;·&nbsp;
-  <a href="https://egulu.cloud/developers">Documentation</a> &nbsp;·&nbsp;
-  <a href="https://docs.egulu.cloud/api/">API reference</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Egulu-Cloud/sdk-dotnet/issues">Issues</a> &nbsp;·&nbsp;
-  <a href="https://egulu.cloud/">Egulu Cloud</a>
-</p>
+[**Install**](#install) &nbsp; · &nbsp; [First request](#count-available-locations) &nbsp; · &nbsp; [Documentation](https://egulu.cloud/developers) &nbsp; · &nbsp; [API reference](https://docs.egulu.cloud/api/) &nbsp; · &nbsp; [Issues](https://github.com/Egulu-Cloud/sdk-dotnet/issues)
+
+[![C# example — var result = await client .V1.Locations.GetAsync();](docs/example.png)](#count-available-locations)
 
 ## Install
 
@@ -59,3 +53,5 @@ The [v0.1.0 release](https://github.com/Egulu-Cloud/sdk-dotnet/releases/tag/v0.1
 - [Report a client issue](https://github.com/Egulu-Cloud/sdk-dotnet/issues) with your SDK version and .NET version. Include a minimal example using sample data.
 - For help with your account or project, email [support@egulu.cloud](mailto:support@egulu.cloud).
 - Report vulnerabilities privately to [security@egulu.cloud](mailto:security@egulu.cloud). Keep tokens, personal information and project details out of public issues.
+
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Egulu Cloud](https://egulu.cloud/)
