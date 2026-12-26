@@ -1,3 +1,5 @@
+<img src="./logo.png" width="104" alt="Egulu Cloud">
+
 # Egulu Cloud SDK for .NET
 
 [![Release v0.1.0](docs/release.svg)](https://github.com/Egulu-Cloud/sdk-dotnet/releases/tag/v0.1.0) [![.NET · 10](docs/runtime.svg)](#install) [![Apache License 2.0](docs/license.svg)](LICENSE)
@@ -10,12 +12,13 @@ Use typed C# request builders to query Egulu Cloud and work with the response in
 
 ## Install
 
-Download [Egulu.Sdk.0.1.0.nupkg](https://github.com/Egulu-Cloud/sdk-dotnet/releases/download/v0.1.0/Egulu.Sdk.0.1.0.nupkg) into a local `packages` directory. From a .NET 10 project, add the package and restore its dependencies from your configured feeds.
+In a .NET 10 project, install [Egulu.Sdk from NuGet](https://www.nuget.org/packages/Egulu.Sdk/0.1.0).
 
 ```sh
-dotnet add package Egulu.Sdk --version 0.1.0 --no-restore
-dotnet restore -p:RestoreAdditionalProjectSources=./packages
+dotnet add package Egulu.Sdk --version 0.1.0
 ```
+
+For a local package source, download [Egulu.Sdk.0.1.0.nupkg](https://github.com/Egulu-Cloud/sdk-dotnet/releases/download/v0.1.0/Egulu.Sdk.0.1.0.nupkg) from the release.
 
 ## Count available locations
 
