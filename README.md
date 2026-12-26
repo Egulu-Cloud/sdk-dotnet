@@ -12,13 +12,13 @@ Use typed C# request builders to query Egulu Cloud and work with the response in
 
 ## Install
 
-In a .NET 10 project, install [Egulu.Sdk from NuGet](https://www.nuget.org/packages/Egulu.Sdk/0.1.0).
+In a .NET 10 project, install [Egulu.Sdk from NuGet](https://www.nuget.org/packages/Egulu.Sdk/0.1.1).
 
 ```sh
-dotnet add package Egulu.Sdk --version 0.1.0
+dotnet add package Egulu.Sdk --version 0.1.1
 ```
 
-For a local package source, download [Egulu.Sdk.0.1.0.nupkg](https://github.com/Egulu-Cloud/sdk-dotnet/releases/download/v0.1.0/Egulu.Sdk.0.1.0.nupkg) from the release.
+For a local package source, download [Egulu.Sdk.0.1.1.nupkg](https://www.nuget.org/api/v2/package/Egulu.Sdk/0.1.1) from NuGet.
 
 ## Count available locations
 
@@ -44,7 +44,7 @@ Run `dotnet run --no-restore`. The program prints the number of locations return
 
 The client exposes Kiota request builders. Use IntelliSense on `client.V1` to discover operations. For cancellable requests, pass a `CancellationToken` to `GetAsync` using the `cancellationToken` parameter.
 
-- **Restore cannot find Egulu.Sdk** — Check that `packages/Egulu.Sdk.0.1.0.nupkg` exists relative to the project directory. Keep your usual NuGet sources available for dependencies.
+- **Restore cannot find Egulu.Sdk** — Check that NuGet.org is enabled or that your configured local source contains `Egulu.Sdk.0.1.1.nupkg`. Keep your usual NuGet sources available for dependencies.
 - **The API returns 401** — Supply a fresh access token to the application process. Do not log the token.
 
 [.NET SDK reference](https://docs.egulu.cloud/sdk/index.html)
